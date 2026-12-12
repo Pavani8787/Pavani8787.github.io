@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavani | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #121a2e;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #8b9cff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #58dfc2;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .home {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .home h1 span {
+            color: #8b9cff;
+        }
+
+        .home p {
+            color: #a8b4ce;
+            max-width: 650px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #8b9cff;
+            color: #10162d;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #58dfc2;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+            color: #8b9cff;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            color: #c0c9dc;
+        }
+
+        .skills-container,
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #121a2e;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #26324d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #8b9cff;
+        }
+
+        .card h3 {
+            color: #58dfc2;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #a8b4ce;
+        }
+
+        .skill {
+            display: inline-block;
+            background: #26324d;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            color: #dce4ff;
+        }
+
+        .education {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .education .card {
+            margin-bottom: 20px;
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 15px;
+            border: 1px solid #26324d;
+            border-radius: 8px;
+            background: #121a2e;
+            color: white;
+            outline: none;
+        }
+
+        textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        footer {
+            background: #121a2e;
+            text-align: center;
+            padding: 20px;
+            color: #a8b4ce;
+        }
+
+        #topBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 12px 17px;
+            border: none;
+            border-radius: 8px;
+            background: #8b9cff;
+            cursor: pointer;
+            display: none;
+            font-size: 18px;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .home h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>Pavani.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <h1>Hi, I'm <span>Pavani</span></h1>
+
+        <h2>Computer Science Engineering Student</h2>
+
+        <p>
+            I am a passionate CSE student interested in Full Stack
+            Development, Artificial Intelligence, Machine Learning
+            and solving real-world problems through technology.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Projects</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2 class="heading">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                I am currently pursuing B.Tech in Computer Science
+                and Engineering. I enjoy learning new technologies,
+                developing applications and improving my programming
+                and problem-solving skills.
+
+                My goal is to become a skilled software developer
+                and create useful applications that solve real-world
+                problems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="heading">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>Programming Languages</h3>
+                <span class="skill">Java</span>
+                <span class="skill">Python</span>
+                <span class="skill">C</span>
+                <span class="skill">JavaScript</span>
+            </div>
+
+            <div class="card">
+                <h3>Frontend Development</h3>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">React.js</span>
+                <span class="skill">JavaScript</span>
+            </div>
+
+            <div class="card">
+                <h3>Backend Development</h3>
+                <span class="skill">Node.js</span>
+                <span class="skill">Express.js</span>
+                <span class="skill">MongoDB</span>
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                <span class="skill">VS Code</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Postman</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2 class="heading">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="card">
+                <h3>AP Government Public Feedback Portal</h3>
+
+                <p>
+                    A full-stack web application designed to collect
+                    public feedback about Andhra Pradesh government
+                    policies and schemes.
+
+                    Includes feedback submission, database storage
+                    and admin functionality.
+                </p>
+
+                <br>
+
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">MongoDB</span>
+            </div>
+
+            <div class="card">
+                <h3>FaultSentinel</h3>
+
+                <p>
+                    An unsupervised machine-health monitoring
+                    research project using vibration signal
+                    feature extraction and classical machine
+                    learning techniques.
+                </p>
+
+                <br>
+
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Signal Processing</span>
+                <span class="skill">Python</span>
+            </div>
+
+            <div class="card">
+                <h3>AI Academic Agent</h3>
+
+                <p>
+                    A proposed AI-powered academic advising system
+                    using Graph-RAG and agentic AI to provide
+                    personalized academic and career pathways.
+                </p>
+
+                <br>
+
+                <span class="skill">Artificial Intelligence</span>
+                <span class="skill">Graph-RAG</span>
+                <span class="skill">Agentic AI</span>
+            </div>
+
+            <div class="card">
+                <h3>Agent Guardian</h3>
+
+                <p>
+                    A proposed AI security system designed to
+                    monitor autonomous AI agent actions and
+                    apply policy-based access decisions.
+                </p>
+
+                <br>
+
+                <span class="skill">AI Security</span>
+                <span class="skill">Agent Safety</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2 class="heading">Education</h2>
+
+        <div class="education">
+
+            <div class="card">
+                <h3>Bachelor of Technology</h3>
+
+                <p>Computer Science and Engineering</p>
+
+                <p>3rd Year</p>
+
+                <p>Institution: Add your college name</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="heading">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <form id="contactForm">
+
+                <input type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required>
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Pavani | All Rights Reserved</p>
+    </footer>
+
+    <button id="topBtn" onclick="topFunction()">↑</button>
+
+    <!-- JavaScript -->
+    <script>
+
+        // Contact form
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let message = document.getElementById("message").value;
+
+            alert(
+                "Thank you " + name +
+                "! Your message has been entered successfully."
+            );
+
+            this.reset();
+
+        });
+
+
+        // Back to top button
+        let topBtn = document.getElementById("topBtn");
+
+        window.onscroll = function() {
+
+            if (document.documentElement.scrollTop > 300) {
+                topBtn.style.display = "block";
+            } else {
+                topBtn.style.display = "none";
+            }
+
+        };
+
+
+        function topFunction() {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
